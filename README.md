@@ -28,7 +28,7 @@ Esta es la interfaz que verás cuando ejecutes la aplicación:
 
 <img width="693" height="282" alt="image" src="https://github.com/user-attachments/assets/30eb6159-4b13-4db6-b033-d43f2f2e8291" />
 
-Es una interfaz de consla donde lo primero que veremos será la bienvenida a la aplicación y el menú de las diferentes opciones para consultar los libros que queramos o tenemos registrados.
+Lo primero que veremos será la bienvenida a la aplicación y el menú de las diferentes opciones para consultar los libros que queramos o tenemos registrados.
 La aplicación nos pedirá que indiquemos la opción que queramos consultar.
 
 Veremos un ejemplo de cada una:
@@ -80,3 +80,4 @@ Para la creación de este proyecto, se usó JAVA con Spring Boot.
 ## Licencia
 
 El proyecto es libre, no cuenta con licencia.
+
